@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized streetwear T-Shirt & TF Logo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,32 C42,36 66,36 70,32 L86,40 C87,40.5 86,47 80,49 L74,47 L74,78 C74,80 72,82 70,82 L38,82 C36,82 34,80 34,78 L34,47 L28,49 C22,47 21,40.5 22,40 Z" />
+    <!-- Collar Cutout -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M44,32 C46,38 62,38 64,32 Z" />
+    <!-- Crimson Bold TF Print Accent -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M44,48 L64,48 L64,52 L56,52 L56,68 L52,68 L52,52 L44,52 Z" />
+</vector>
